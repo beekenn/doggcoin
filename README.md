@@ -1,0 +1,2 @@
+# doggcoin
+public
